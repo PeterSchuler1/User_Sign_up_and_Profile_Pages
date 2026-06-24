@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="User_Sign_up_and_Profile_Pages.ProfilePage"
+    Title="Profile">
+
+    <VerticalStackLayout
+        Padding="20"
+        Spacing="15">
+
+        <Label
+            Text="Profile Page"
+            FontSize="28"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="Signup Successful!"
+            FontSize="20"
+            TextColor="Green"
+            HorizontalOptions="Center" />
+
+        <Label
+            Text="Username:"
+            FontAttributes="Bold" />
+
+        <Label
+            x:Name="UsernameLabel"
+            FontSize="18" />
+
+        <Label
+            Text="Email:"
+            FontAttributes="Bold" />
+
+        <Label
+            x:Name="EmailLabel"
+            FontSize="18" />
+
+        <Button
+            Text="Sign Out"
+            Clicked="OnSignOutClicked" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
